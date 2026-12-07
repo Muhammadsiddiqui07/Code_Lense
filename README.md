@@ -1,3 +1,5 @@
+[![CodeLens CI](https://github.com/Muhammadsiddiqui07/Code_Lense/actions/workflows/ci.yml/badge.svg)](https://github.com/Muhammadsiddiqui07/Code_Lense/actions/workflows/ci.yml)
+
 # CodeLens
 
 **Chat with any public GitHub repository using RAG.** Paste a repo URL, let CodeLens index the code, then ask questions like *"What is the tech stack?"*, *"Where is authentication handled?"* or *"Explain the folder structure"*. Every answer comes with the files it was based on.
